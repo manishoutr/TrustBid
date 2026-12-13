@@ -1,0 +1,7 @@
+Name: Manish Kumar Acharya
+College: Odisha University of Technology and Research (OUTR)
+Roll Number: 23110884
+Branch: Mechanical (Robotics and AI)
+Year: Final year
+GitHub Username: manishoutr
+One Line About Yourself: I enjoy building open-source projects, sports tech, and campus apps.
